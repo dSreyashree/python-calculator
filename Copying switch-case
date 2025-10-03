@@ -1,0 +1,5 @@
+#Circle,square and rectangle area as per user choice but using loop, i.e it keeps asking 
+#until the user wants to quit
+
+n=int(input('Enter your choice 1.Circle 2.Square 3.Rectangle ::'))
+While True:
